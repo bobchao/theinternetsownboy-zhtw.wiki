@@ -33,4 +33,11 @@
 
 # 工作環境範例
 
-<a href="https://www.flickr.com/photos/bobchao/17009443191" title="修改字幕的工作環境 by 柏強 趙, on Flickr"><img src="https://farm8.staticflickr.com/7642/17009443191_23b14b55c9_h.jpg" width="1600" height="1195" alt="修改字幕的工作環境"></a>
+<a href="https://www.flickr.com/photos/bobchao/17009443191" title="修改字幕的工作環境 by 柏強 趙, on Flickr"><img src="https://farm8.staticflickr.com/7642/17009443191_23b14b55c9_h.jpg" alt="修改字幕的工作環境"></a>
+
+由左至右、由上而下：
+
+* Aegisub 的視訊窗格
+* Aegisub 主畫面
+* 原文字幕（參考用）
+* 耳機：有會比較容易專心
